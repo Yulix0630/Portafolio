@@ -109,7 +109,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Notificaciones Toast Sutiles
+  // 6. Reflejo Especular Suave para Superficies Liquid Glass
+  const glassElements = document.querySelectorAll('.liquid-glass');
+  glassElements.forEach(el => {
+    el.addEventListener('pointermove', (e) => {
+      const rect = el.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      el.style.setProperty('--gx', `${x}px`);
+      el.style.setProperty('--gy', `${y}px`);
+    });
+  });
+
+  // 7. Notificaciones Toast Sutiles
   function showToast(message) {
     const container = document.getElementById('toast-container');
     if (!container) return;

@@ -3,54 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carlos Molina — Ingeniero de Sistemas & Auxiliar Contable</title>
-  <meta name="description" content="Portafolio profesional de Carlos Arturo Molina Tomases. Ingeniero de Sistemas en formación y Auxiliar Contable con experiencia en World Office, conciliaciones bancarias, comprobantes de egreso, Python, React y SQL.">
+  <title>Carlos Molina — Ingeniero de Sistemas &amp; Auxiliar Contable</title>
+  <meta name="description" content="Portafolio profesional de Carlos Arturo Molina Tomases. Ingeniero de Sistemas en formación y Auxiliar Contable con experiencia en World Office, conciliaciones bancarias, comprobantes de egreso y soporte TICs.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%233b82f6'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>">
 </head>
 <body>
 
-  <!-- Barra de Navegación -->
-  <header>
+  <!-- Fondo ambiental fluido para refracción Liquid Glass -->
+  <div class="liquid-backdrop" aria-hidden="true">
+    <div class="liquid-orb liquid-orb-1"></div>
+    <div class="liquid-orb liquid-orb-2"></div>
+    <div class="liquid-orb liquid-orb-3"></div>
+  </div>
+
+  <!-- Barra de Navegación Flotante Liquid Glass -->
+  <header class="navbar-wrapper">
     <nav class="navbar">
-      <div class="container nav-inner">
-        <a href="#inicio" class="nav-brand">
-          <div class="brand-badge">CM</div>
-          <span class="brand-title">Carlos Molina<span class="brand-sub">.</span></span>
-        </a>
+      <a href="#inicio" class="nav-brand">
+        <div class="brand-badge">CM</div>
+        <span class="brand-title">Carlos Molina<span class="brand-sub">.</span></span>
+      </a>
 
-        <ul class="nav-links" id="nav-links">
-          <li><a href="#inicio" class="active">Inicio</a></li>
-          <li><a href="#experiencia">Experiencia</a></li>
-          <li><a href="#habilidades">Habilidades</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#perfil">Sobre Mí</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#perfil">Sobre Mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
 
-        <div class="nav-actions">
-          <!-- Selector de Modo Oscuro / Claro -->
-          <button id="theme-btn" class="theme-btn" title="Cambiar a Modo Claro / Oscuro" aria-label="Cambiar tema">
-            <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-            <svg id="theme-icon-sun" style="display:none;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="5"></circle>
-              <line x1="12" y1="1" x2="12" y2="3"></line>
-              <line x1="12" y1="21" x2="12" y2="23"></line>
-              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-              <line x1="1" y1="12" x2="3" y2="12"></line>
-              <line x1="21" y1="12" x2="23" y2="12"></line>
-              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-            </svg>
-          </button>
+      <div class="nav-actions">
+        <!-- Selector de Modo Oscuro / Claro -->
+        <button id="theme-btn" class="theme-btn" title="Cambiar a Modo Claro / Oscuro" aria-label="Cambiar tema">
+          <svg id="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" style="display:none;" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
 
-          <a href="https://wa.me/573233318962" target="_blank" class="btn-nav-contact">WhatsApp</a>
+        <a href="https://wa.me/573233318962" target="_blank" class="btn-nav-contact">WhatsApp</a>
 
-          <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menú">☰</button>
-        </div>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir Menú">☰</button>
       </div>
     </nav>
   </header>
@@ -63,7 +68,7 @@
         <div class="hero-badge-row">
           <div class="status-badge">
             <span class="status-dot"></span>
-            <span>Disponible para prácticas profesionales & empleo</span>
+            <span>Disponible para prácticas profesionales &amp; empleo</span>
           </div>
           <div class="location-badge">
             📍 Barranquilla, Colombia
@@ -74,7 +79,7 @@
         <div class="hero-tagline">Ingeniero de Sistemas en formación &bull; Auxiliar Contable</div>
 
         <p class="hero-bio">
-          Estudiante de <strong>Ingeniería de Sistemas en la Universidad CEIPA</strong> con más de <strong>5 años de experiencia continua</strong> en soporte técnico de TICs y gestión contable/administrativa en <em>Todo Eléctricos Tavo</em>. Dominio en software contable empresarial (especialmente <strong>World Office</strong>), registro de <strong>comprobantes de egreso</strong>, <strong>conciliaciones bancarias</strong> y facturación, integrado con sólidas competencias en desarrollo de software con <strong>Python, React, bases de datos SQL y Docker</strong>.
+          Estudiante de <strong>Ingeniería de Sistemas en la Universidad CEIPA</strong> con más de <strong>5 años de experiencia continua</strong> en soporte técnico de TICs y gestión contable/administrativa en <em>Todo Eléctricos Tavo</em>. Dominio en software contable empresarial (especialmente <strong>World Office</strong>), registro de <strong>comprobantes de egreso</strong>, <strong>conciliaciones bancarias</strong> y facturación, complementado con formación en diseño de sistemas, análisis lógico y bases de datos <strong>SQL</strong>.
         </p>
 
         <div class="hero-actions">
@@ -96,27 +101,22 @@
           </a>
         </div>
 
-        <!-- Métricas / Destacados -->
+        <!-- Métricas / Destacados (3 tarjetas Liquid Glass) -->
         <div class="hero-highlights">
-          <div class="highlight-card">
+          <div class="highlight-card liquid-glass">
             <div class="highlight-number">+5 Años</div>
             <div class="highlight-title">Experiencia Continua</div>
             <div class="highlight-desc">Auxiliar Contable y Técnico en Sistemas</div>
           </div>
-          <div class="highlight-card">
+          <div class="highlight-card liquid-glass">
             <div class="highlight-number">World Office</div>
             <div class="highlight-title">Software Contable</div>
             <div class="highlight-desc">Comprobantes, conciliaciones y causación</div>
           </div>
-          <div class="highlight-card">
+          <div class="highlight-card liquid-glass">
             <div class="highlight-number">CEIPA</div>
             <div class="highlight-title">Ingeniería de Sistemas</div>
             <div class="highlight-desc">Diseño de software, SQL y arquitectura</div>
-          </div>
-          <div class="highlight-card">
-            <div class="highlight-number">Full Stack</div>
-            <div class="highlight-title">Desarrollo Web</div>
-            <div class="highlight-desc">Python, Flask, React y Docker</div>
           </div>
         </div>
       </div>
@@ -127,7 +127,7 @@
       <div class="container">
         <div class="section-header">
           <span class="section-label">Trayectoria</span>
-          <h2 class="section-title">Experiencia Laboral & Educación</h2>
+          <h2 class="section-title">Experiencia Laboral &amp; Educación</h2>
           <p class="section-description">
             Sólido recorrido combinando gestión contable-financiera, soporte tecnológico empresarial y formación universitaria en ingeniería.
           </p>
@@ -137,7 +137,7 @@
           <!-- Item 1: Todo Eléctricos Tavo (Detallado) -->
           <div class="timeline-item">
             <div class="timeline-node featured"></div>
-            <div class="exp-card highlighted">
+            <div class="exp-card highlighted liquid-glass">
               <div class="exp-header">
                 <div>
                   <h3 class="exp-role">Auxiliar Contable y Técnico en Sistemas</h3>
@@ -176,7 +176,7 @@
           <!-- Item 2: Universidad CEIPA -->
           <div class="timeline-item">
             <div class="timeline-node"></div>
-            <div class="exp-card">
+            <div class="exp-card liquid-glass">
               <div class="exp-header">
                 <div>
                   <h3 class="exp-role">Ingeniería de Sistemas</h3>
@@ -185,14 +185,13 @@
                 <div class="exp-date-badge">Enero 2025 – Presente • En curso</div>
               </div>
               <p style="font-size: 0.93rem; color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.6;">
-                Formación profesional orientada al diseño y desarrollo de soluciones de software, arquitectura de sistemas por capas, programación orientada a objetos (POO), modelado y administración de bases de datos relacionales SQL, y optimización de procesos empresariales mediante tecnología. Excelente rendimiento académico y compromiso formativo.
+                Formación profesional orientada al diseño y desarrollo de soluciones de software, análisis de sistemas, lógica de programación, modelado y administración de bases de datos relacionales SQL, y optimización de procesos empresariales mediante tecnología. Excelente rendimiento académico y compromiso formativo.
               </p>
               <div class="exp-tags">
                 <span class="exp-tag">Arquitectura de Software</span>
                 <span class="exp-tag">Bases de Datos SQL</span>
-                <span class="exp-tag">POO</span>
-                <span class="exp-tag">Python & React</span>
-                <span class="exp-tag">Clean Architecture</span>
+                <span class="exp-tag">Lógica de Programación</span>
+                <span class="exp-tag">Análisis de Sistemas</span>
               </div>
             </div>
           </div>
@@ -200,7 +199,7 @@
           <!-- Item 3: SuperBrix S.A. -->
           <div class="timeline-item">
             <div class="timeline-node"></div>
-            <div class="exp-card">
+            <div class="exp-card liquid-glass">
               <div class="exp-header">
                 <div>
                   <h3 class="exp-role">Auxiliar de TIC's (Prácticas)</h3>
@@ -222,7 +221,7 @@
           <!-- Item 4: SENA -->
           <div class="timeline-item">
             <div class="timeline-node"></div>
-            <div class="exp-card">
+            <div class="exp-card liquid-glass">
               <div class="exp-header">
                 <div>
                   <h3 class="exp-role">Técnico en Documentación y Registro de Operaciones Contables</h3>
@@ -244,7 +243,7 @@
           <!-- Item 5: Education HUB -->
           <div class="timeline-item">
             <div class="timeline-node"></div>
-            <div class="exp-card">
+            <div class="exp-card liquid-glass">
               <div class="exp-header">
                 <div>
                   <h3 class="exp-role">Auxiliar de Sistemas</h3>
@@ -271,18 +270,18 @@
       <div class="container">
         <div class="section-header">
           <span class="section-label">Competencias</span>
-          <h2 class="section-title">Habilidades & Especialidades</h2>
+          <h2 class="section-title">Habilidades &amp; Especialidades</h2>
           <p class="section-description">
-            Perfil multidisciplinario que une el rigor del área contable-administrativa con la ingeniería de software y la infraestructura técnica.
+            Perfil multidisciplinario enfocado en la gestión contable-administrativa, el software empresarial y la infraestructura técnica de sistemas.
           </p>
         </div>
 
         <div class="skills-grid">
           <!-- Col 1: Software Contable & Gestión -->
-          <div class="skill-card">
+          <div class="skill-card liquid-glass">
             <div class="skill-card-header">
               <div class="skill-card-icon">📊</div>
-              <h3 class="skill-card-title">Contabilidad & Gestión</h3>
+              <h3 class="skill-card-title">Contabilidad &amp; Gestión</h3>
             </div>
             <div class="skill-items-list">
               <div class="skill-item">
@@ -302,77 +301,17 @@
                 <span class="skill-item-badge">Avanzado</span>
               </div>
               <div class="skill-item">
-                <span class="skill-item-name">Control de Inventarios & Nómina</span>
+                <span class="skill-item-name">Control de Inventarios &amp; Nómina</span>
                 <span class="skill-item-badge">Práctico</span>
               </div>
             </div>
           </div>
 
-          <!-- Col 2: Desarrollo Web & Frontend -->
-          <div class="skill-card">
-            <div class="skill-card-header">
-              <div class="skill-card-icon">💻</div>
-              <h3 class="skill-card-title">Desarrollo Web & Frontend</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-item">
-                <span class="skill-item-name">React 19 & Vite</span>
-                <span class="skill-item-badge">Intermedio</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">JavaScript (ES6+)</span>
-                <span class="skill-item-badge">Sólido</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">Tailwind CSS & CSS3</span>
-                <span class="skill-item-badge">Avanzado</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">HTML5 Semántico & Accesible</span>
-                <span class="skill-item-badge">Dominio</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">Consumo de APIs REST (JSON)</span>
-                <span class="skill-item-badge">Sólido</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Col 3: Backend & Bases de Datos -->
-          <div class="skill-card">
-            <div class="skill-card-header">
-              <div class="skill-card-icon">⚙️</div>
-              <h3 class="skill-card-title">Backend & Datos</h3>
-            </div>
-            <div class="skill-items-list">
-              <div class="skill-item">
-                <span class="skill-item-name">Python 3 (Flask / Scripts)</span>
-                <span class="skill-item-badge">Sólido</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">SQL (MySQL & SQLite)</span>
-                <span class="skill-item-badge">Sólido</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">Programación Orientada a Objetos</span>
-                <span class="skill-item-badge">Sólido</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">Docker (Contenedores de BD)</span>
-                <span class="skill-item-badge">Práctico</span>
-              </div>
-              <div class="skill-item">
-                <span class="skill-item-name">Prisma ORM & Modelado</span>
-                <span class="skill-item-badge">Práctico</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Col 4: Infraestructura & TICs -->
-          <div class="skill-card">
+          <!-- Col 2: Infraestructura & TICs -->
+          <div class="skill-card liquid-glass">
             <div class="skill-card-header">
               <div class="skill-card-icon">🛠️</div>
-              <h3 class="skill-card-title">Soporte & Infraestructura</h3>
+              <h3 class="skill-card-title">Soporte &amp; Infraestructura</h3>
             </div>
             <div class="skill-items-list">
               <div class="skill-item">
@@ -388,11 +327,11 @@
                 <span class="skill-item-badge">Sólido</span>
               </div>
               <div class="skill-item">
-                <span class="skill-item-name">Redes Locales & Conectividad</span>
+                <span class="skill-item-name">Redes Locales &amp; Conectividad</span>
                 <span class="skill-item-badge">Práctico</span>
               </div>
               <div class="skill-item">
-                <span class="skill-item-name">Git & Flujos de Trabajo en GitHub</span>
+                <span class="skill-item-name">Git &amp; Flujos de Trabajo en GitHub</span>
                 <span class="skill-item-badge">Sólido</span>
               </div>
             </div>
@@ -406,37 +345,15 @@
       <div class="container">
         <div class="section-header">
           <span class="section-label">Desarrollo</span>
-          <h2 class="section-title">Proyectos Destacados</h2>
+          <h2 class="section-title">Proyecto Destacado</h2>
           <p class="section-description">
-            Muestras de código y aplicaciones que evidencian diseño en capas, separación de responsabilidades y persistencia real.
+            Aplicación diseñada para optimizar la gestión operativa y el seguimiento de incidencias técnicas.
           </p>
         </div>
 
         <div class="projects-grid">
-          <!-- Proyecto 1: Quantum Core -->
-          <div class="project-card">
-            <div class="project-category">Full Stack &bull; Arquitectura 3 Capas</div>
-            <h3 class="project-title">Quantum Core — Sistema Transaccional</h3>
-            <p class="project-desc">
-              Aplicación web integral para el registro y gestión de transacciones comerciales. Construida en 3 capas desacopladas: interfaz moderna en React, API REST robusta en Flask y base de datos relacional MySQL contenedorizada en Docker utilizando Prisma ORM. Incluye validaciones de negocio orientadas a objetos y manejo de excepciones.
-            </p>
-            <div class="project-techs">
-              <span class="project-tech">React 19</span>
-              <span class="project-tech">Flask</span>
-              <span class="project-tech">MySQL en Docker</span>
-              <span class="project-tech">Prisma ORM</span>
-              <span class="project-tech">POO</span>
-            </div>
-            <div class="project-actions">
-              <a href="https://github.com/Yulix0630" target="_blank" class="project-link">
-                <span>Ver en GitHub</span>
-                <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Proyecto 2: Help Desk -->
-          <div class="project-card">
+          <!-- Proyecto: Help Desk -->
+          <div class="project-card liquid-glass">
             <div class="project-category">Web &bull; Soporte Técnico</div>
             <h3 class="project-title">Sistema de Gestión Help Desk</h3>
             <p class="project-desc">
@@ -446,33 +363,11 @@
               <span class="project-tech">Python</span>
               <span class="project-tech">SQL</span>
               <span class="project-tech">HTML5 / CSS3</span>
-              <span class="project-tech">Analítica</span>
+              <span class="project-tech">Lógica / Análisis</span>
             </div>
             <div class="project-actions">
               <a href="https://github.com/Yulix0630" target="_blank" class="project-link">
-                <span>Repositorio de Código</span>
-                <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Proyecto 3: Validación Contable POO -->
-          <div class="project-card">
-            <div class="project-category">Lógica &bull; Patrones de Diseño</div>
-            <h3 class="project-title">Módulo de Validación & Datos Financieros</h3>
-            <p class="project-desc">
-              Implementación de módulos orientados a objetos en Python para la verificación de asientos contables, validación estricta de saldos no negativos mediante setters/encapsulamiento y serialización JSON estructurada para intercambio seguro de información.
-            </p>
-            <div class="project-techs">
-              <span class="project-tech">Python 3</span>
-              <span class="project-tech">POO</span>
-              <span class="project-tech">JSON</span>
-              <span class="project-tech">UML</span>
-              <span class="project-tech">SQLite</span>
-            </div>
-            <div class="project-actions">
-              <a href="https://github.com/Yulix0630" target="_blank" class="project-link">
-                <span>Ver Arquitectura</span>
+                <span>Repositorio de Código en GitHub</span>
                 <span>→</span>
               </a>
             </div>
@@ -492,7 +387,7 @@
           </p>
         </div>
 
-        <div class="profile-overview">
+        <div class="profile-overview liquid-glass">
           <div class="profile-grid">
             <div>
               <h3 class="profile-col-title">Enfoque Profesional</h3>
@@ -500,19 +395,19 @@
                 Mi trayectoria de más de 5 años en <strong>Todo Eléctricos Tavo</strong> me ha permitido entender a profundidad el funcionamiento real de las operaciones de una empresa: desde la causación de comprobantes de egreso, la gestión de inventarios y las conciliaciones bancarias en <strong>World Office</strong>, hasta la necesidad de mantener equipos y redes funcionando sin interrupciones.
               </p>
               <p class="profile-text">
-                Esta experiencia práctica me otorga una ventaja clave como <strong>futuro Ingeniero de Sistemas en CEIPA</strong>: no desarrollo código aislado, sino sistemas diseñados para resolver necesidades reales de negocio, con orden, control de errores y datos íntegros.
+                Esta experiencia práctica me otorga una ventaja clave como <strong>futuro Ingeniero de Sistemas en CEIPA</strong>: comprendo el valor del orden, el control de errores y la integridad de los datos para resolver necesidades reales de negocio.
               </p>
             </div>
             <div>
               <h3 class="profile-col-title">Valores y Metodología</h3>
               <p class="profile-text">
-                • <strong>Puntualidad y rigor analítico:</strong> La contabilidad enseña que cada cifra debe cuadrar con exactitud; aplico el mismo rigor al código, pruebas y bases de datos.
+                • <strong>Puntualidad y rigor analítico:</strong> La contabilidad enseña que cada cifra debe cuadrar con exactitud; aplico el mismo rigor al análisis de sistemas, procesos y datos.
               </p>
               <p class="profile-text">
                 • <strong>Adaptabilidad y aprendizaje continuo:</strong> Combino mi jornada laboral con mis estudios de ingeniería, demostrando capacidad de organización, disciplina y resiliencia ante nuevos retos.
               </p>
               <p class="profile-text">
-                • <strong>Orientación a resultados:</strong> Preparado para aportar valor inmediato en áreas de desarrollo web, administración de bases de datos o soporte de sistemas empresariales.
+                • <strong>Orientación a resultados:</strong> Preparado para aportar valor inmediato en áreas contables, administrativas o de soporte técnico y gestión de sistemas empresariales.
               </p>
             </div>
           </div>
@@ -535,7 +430,7 @@
           <!-- Columna 1: Tarjetas de Contacto -->
           <div class="contact-channels">
             <!-- WhatsApp -->
-            <a href="https://wa.me/573233318962" target="_blank" class="contact-card">
+            <a href="https://wa.me/573233318962" target="_blank" class="contact-card liquid-glass">
               <div class="contact-icon">💬</div>
               <div>
                 <div class="contact-label">WhatsApp Directo</div>
@@ -544,7 +439,7 @@
             </a>
 
             <!-- Correo -->
-            <div class="contact-card" id="copy-email-card" title="Haz clic para copiar el correo">
+            <div class="contact-card liquid-glass" id="copy-email-card" title="Haz clic para copiar el correo">
               <div class="contact-icon">✉️</div>
               <div>
                 <div class="contact-label">Correo Electrónico (Clic para copiar)</div>
@@ -553,7 +448,7 @@
             </div>
 
             <!-- LinkedIn -->
-            <a href="https://linkedin.com/in/carlos-arturo-molina-tomases-a8856a124/" target="_blank" class="contact-card">
+            <a href="https://linkedin.com/in/carlos-arturo-molina-tomases-a8856a124/" target="_blank" class="contact-card liquid-glass">
               <div class="contact-icon">💼</div>
               <div>
                 <div class="contact-label">LinkedIn Profesional</div>
@@ -562,7 +457,7 @@
             </a>
 
             <!-- GitHub -->
-            <a href="https://github.com/Yulix0630" target="_blank" class="contact-card">
+            <a href="https://github.com/Yulix0630" target="_blank" class="contact-card liquid-glass">
               <div class="contact-icon">🐙</div>
               <div>
                 <div class="contact-label">GitHub</div>
@@ -572,7 +467,7 @@
           </div>
 
           <!-- Columna 2: Formulario -->
-          <div class="contact-form-container">
+          <div class="contact-form-container liquid-glass">
             <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1.25rem;">Enviar un mensaje</h3>
             <form id="contact-form">
               <div class="form-group">
